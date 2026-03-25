@@ -15,13 +15,13 @@ def init_db():
     db = get_db()
     cursor = db.cursor()
     # Таблица для списка сообщений (до 200 записей)
-    cursor.execute('''
-        DROP TABLE IF EXISTS messages
-    ''')
+    # cursor.execute('''
+    #     DROP TABLE IF EXISTS messages
+    # ''')
 
-    cursor.execute('''
-            DROP TABLE IF EXISTS senders
-        ''')
+    # cursor.execute('''
+    #         DROP TABLE IF EXISTS senders
+    #     ''')
 
     cursor.execute('''
         CREATE TABLE IF NOT EXISTS messages (
